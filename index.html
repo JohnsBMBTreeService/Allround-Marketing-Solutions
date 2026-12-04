@@ -8,7 +8,7 @@
   <meta property="og:title" content="Allround Marketing Solutions — Accelerated Advancement" />
   <meta property="og:description" content="We don't just build websites — we build growth. Digital marketing, security, and tech support for businesses nationwide." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230a1aab'/%3E%3Ctext x='50' y='68' font-size='42' text-anchor='middle' fill='%23e8eaf2' font-weight='bold' font-family='sans-serif'%3EAMS%3C/text%3E%3C/svg%3E" />
+  <meta property="og:image" content="ams-logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -68,6 +68,18 @@
       background-clip: text;
     }
 
+    /* ========== LOGO STYLES ========== */
+    .ams-logo-img {
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 0 15px rgba(232, 100, 12, 0.4);
+      background-color: #000; /* Blends the logo's black background */
+    }
+    .nav-logo .ams-logo-img { width: 44px; height: 44px; flex-shrink: 0; }
+    .hero-badge .ams-logo-img { width: 36px; height: 36px; }
+    .footer-brand .ams-logo-img { width: 44px; height: 44px; }
+    .portal-badge .ams-logo-img { width: 80px; height: 80px; margin: 0 auto; }
+
     /* ========== BUTTONS ========== */
     .btn {
       display: inline-flex;
@@ -122,8 +134,7 @@
       height: 100%;
       gap: 20px;
     }
-    .nav-logo { display: flex; align-items: center; gap: 10px; }
-    .nav-logo svg { width: 40px; height: 40px; flex-shrink: 0; }
+    .nav-logo { display: flex; align-items: center; gap: 12px; }
     .nav-logo span {
       font-family: var(--font-display);
       font-weight: 700;
@@ -198,7 +209,7 @@
     .hero-badge {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
       padding: 8px 16px 8px 8px;
       border-radius: 999px;
       background: rgba(10, 26, 171, 0.25);
@@ -209,7 +220,6 @@
       color: var(--text-muted);
       animation: fadeInUp 0.8s ease both;
     }
-    .hero-badge svg { width: 32px; height: 32px; }
     .hero-badge .dot {
       width: 8px; height: 8px;
       border-radius: 50%;
@@ -488,8 +498,7 @@
       z-index: 1;
       padding: 24px;
     }
-    .about-photo-inner svg { width: 80px; height: 80px; margin: 0 auto 16px; }
-    .about-photo-inner span { font-family: var(--font-display); font-size: 1.1rem; color: var(--text-muted); }
+    .about-photo-inner span { font-family: var(--font-display); font-size: 1.1rem; color: var(--text-muted); margin-top: 16px; display: block;}
     .about-text h2 { margin-bottom: 24px; }
     .about-text p { color: var(--text-muted); margin-bottom: 18px; font-size: 0.98rem; }
     .about-text p strong { color: var(--text); }
@@ -721,7 +730,6 @@
       text-align: center;
       margin-bottom: 28px;
     }
-    .portal-badge svg { width: 56px; height: 56px; margin: 0 auto; }
 
     /* ========== FOOTER ========== */
     .footer {
@@ -846,11 +854,8 @@
 <nav class="nav" role="navigation" aria-label="Main navigation">
   <div class="container">
     <a href="#home" class="nav-logo" aria-label="AMS Home">
-      <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <circle cx="50" cy="50" r="46" stroke="#0a1aab" stroke-width="3" fill="none"/>
-        <circle cx="50" cy="50" r="38" stroke="#e8640c" stroke-width="1.5" stroke-dasharray="6 8" fill="none"/>
-        <text x="50" y="60" font-size="34" text-anchor="middle" fill="#e8eaf2" font-weight="700" font-family="Space Grotesk, sans-serif">AMS</text>
-      </svg>
+      <!-- REPLACED SVG WITH YOUR IMAGE -->
+      <img src="ams-logo.jpg" alt="AMS Logo" class="ams-logo-img" />
       <span>AMS</span>
     </a>
     <div class="nav-links" id="navLinks">
@@ -878,11 +883,8 @@
   <div class="container">
     <div class="hero-content">
       <div class="hero-badge">
-        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <circle cx="50" cy="50" r="46" stroke="#0a1aab" stroke-width="3" fill="none"/>
-          <circle cx="50" cy="50" r="38" stroke="#e8640c" stroke-width="1.5" stroke-dasharray="6 8" fill="none"/>
-          <text x="50" y="60" font-size="34" text-anchor="middle" fill="#e8eaf2" font-weight="700" font-family="Space Grotesk, sans-serif">AMS</text>
-        </svg>
+        <!-- REPLACED SVG WITH YOUR IMAGE -->
+        <img src="ams-logo.jpg" alt="AMS Logo" class="ams-logo-img" />
         <span class="dot"></span>
         <span>Full-Service Digital Growth Agency</span>
       </div>
@@ -1118,12 +1120,9 @@
     <div class="about-grid">
       <div class="about-photo fade-in">
         <div class="about-photo-inner">
-          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <circle cx="50" cy="50" r="46" stroke="#0a1aab" stroke-width="2" fill="none"/>
-            <circle cx="50" cy="50" r="38" stroke="#e8640c" stroke-width="1" stroke-dasharray="6 8" fill="none"/>
-            <text x="50" y="60" font-size="34" text-anchor="middle" fill="#e8eaf2" font-weight="700" font-family="Space Grotesk, sans-serif">AMS</text>
-          </svg>
-          <span>Headshot Coming Soon</span>
+          <!-- REPLACED SVG WITH YOUR IMAGE -->
+          <img src="ams-logo.jpg" alt="AMS Logo" class="ams-logo-img" style="margin: 0 auto 16px;" />
+          <span>John — Founder, AMS</span>
         </div>
       </div>
       <div class="about-text fade-in">
@@ -1394,11 +1393,8 @@
   <div class="container">
     <div class="portal-card fade-in">
       <div class="portal-badge">
-        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <circle cx="50" cy="50" r="46" stroke="#0a1aab" stroke-width="3" fill="none"/>
-          <circle cx="50" cy="50" r="38" stroke="#e8640c" stroke-width="1.5" stroke-dasharray="6 8" fill="none"/>
-          <text x="50" y="60" font-size="34" text-anchor="middle" fill="#e8eaf2" font-weight="700" font-family="Space Grotesk, sans-serif">AMS</text>
-        </svg>
+        <!-- REPLACED SVG WITH YOUR IMAGE -->
+        <img src="ams-logo.jpg" alt="AMS Logo" class="ams-logo-img" />
       </div>
       <h2>Client Portal</h2>
       <p class="sub">Secure access for AMS clients. Portal coming soon.</p>
@@ -1426,11 +1422,8 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <a href="#home" class="nav-logo" aria-label="AMS Home">
-          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width: 40px; height: 40px;">
-            <circle cx="50" cy="50" r="46" stroke="#0a1aab" stroke-width="3" fill="none"/>
-            <circle cx="50" cy="50" r="38" stroke="#e8640c" stroke-width="1.5" stroke-dasharray="6 8" fill="none"/>
-            <text x="50" y="60" font-size="34" text-anchor="middle" fill="#e8eaf2" font-weight="700" font-family="Space Grotesk, sans-serif">AMS</text>
-          </svg>
+          <!-- REPLACED SVG WITH YOUR IMAGE -->
+          <img src="ams-logo.jpg" alt="AMS Logo" class="ams-logo-img" />
           <span>AMS</span>
         </a>
         <p>Accelerated Advancement for Your Business. Born on the Gulf Coast. Built for businesses everywhere.</p>
