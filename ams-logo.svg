@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="amsTitle">
+  <title id="amsTitle">AMS</title>
+  <rect width="512" height="512" rx="256" fill="#0a0d14"/>
+  <circle cx="256" cy="256" r="236" fill="none" stroke="#e8640c" stroke-width="16"/>
+  <text x="256" y="286" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="168" font-weight="700" fill="#e8eaf2" letter-spacing="-4">AMS</text>
+</svg>

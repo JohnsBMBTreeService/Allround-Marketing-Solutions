@@ -3,8 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <title>Contact — Allround Marketing Solutions</title>
+  <meta name="description" content="Call Allround Marketing Solutions at (228) 213-3019 or send a message to plan your website, SEO, and digital growth strategy." />
+  <link rel="canonical" href="https://allroundms.com/contact.html" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Allround Marketing Solutions" />
+  <meta property="og:title" content="Contact — Allround Marketing Solutions" />
+  <meta property="og:description" content="Call Allround Marketing Solutions at (228) 213-3019 or send a message to plan your website, SEO, and digital growth strategy." />
+  <meta property="og:url" content="https://allroundms.com/contact.html" />
+  <meta property="og:image" content="https://allroundms.com/ams-logo.svg" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Contact — Allround Marketing Solutions" />
+  <meta name="twitter:description" content="Call Allround Marketing Solutions at (228) 213-3019 or send a message to plan your website, SEO, and digital growth strategy." />
+  <meta name="twitter:image" content="https://allroundms.com/ams-logo.svg" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root { --bg: #0a0d14; --bg-elevated: #111624; --primary: #0a1aab; --accent: #e8640c; --text: #e8eaf2; --text-muted: #9aa3b5; --border: #1e2438; --radius: 16px; --font-display: 'Space Grotesk', sans-serif; --font-body: 'Inter', sans-serif; --nav-height: 72px; --transition: 0.3s ease; }
@@ -52,20 +69,22 @@
     .footer-col a { display: block; font-size: 0.88rem; color: var(--text-muted); margin-bottom: 10px; transition: color var(--transition); }
     .footer-col a:hover { color: var(--accent); }
     .footer-bottom { border-top: 1px solid var(--border); padding-top: 24px; display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-muted); }
-    .live-chat-btn { position: fixed; bottom: 24px; right: 24px; width: 56px; height: 56px; border-radius: 50%; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 24px rgba(232, 100, 12, 0.5); z-index: 999; border: none; cursor: pointer; }
+    .live-chat-btn { position: fixed; bottom: 24px; right: 24px; min-width: 56px; height: 56px; padding: 0 16px; border-radius: 999px; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 24px rgba(232, 100, 12, 0.5); z-index: 999; border: none; cursor: pointer; font-size: 0.85rem; font-weight: 600; text-decoration: none; }
     @media (max-width: 1024px) { .contact-grid { grid-template-columns: 1fr; } }
     @media (max-width: 768px) {
       .nav-links { display: none; position: fixed; top: var(--nav-height); left: 0; right: 0; background: var(--bg); flex-direction: column; padding: 24px; border-bottom: 1px solid var(--border); }
       .nav-links.open { display: flex; } .nav-toggle { display: flex; } .nav-cta { display: none; }
       .footer-grid { grid-template-columns: 1fr; } .form-row { grid-template-columns: 1fr; }
     }
+    .form-fallback { margin-top: 20px; font-size: 0.9rem; color: var(--text-muted); }
+    .form-fallback a { color: var(--accent); text-decoration: underline; }
   </style>
 </head>
 <body>
 
   <nav class="nav">
     <div class="container">
-      <a href="index.html" class="nav-logo"><img src="ams-logo.jpg" alt="AMS Logo" class="ams-logo-img" /><span>AMS</span></a>
+      <a href="index.html" class="nav-logo"><img src="ams-logo.svg" alt="AMS" class="ams-logo-img" /><span>AMS</span></a>
       <div class="nav-links" id="navLinks">
         <a href="index.html">Home</a>
         <a href="services.html">Services</a>
@@ -75,7 +94,7 @@
         <a href="resources.html">Resources</a>
         <a href="contact.html" class="active">Contact</a>
       </div>
-      <div class="nav-cta"><a href="contact.html" class="btn btn-primary btn-sm">Get Started</a><button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button></div>
+      <div class="nav-cta"><a href="contact.html" class="btn btn-primary btn-sm">Get Started</a><button class="nav-toggle" id="navToggle" aria-label="Open menu"><span></span><span></span><span></span></button></div>
     </div>
   </nav>
 
@@ -90,18 +109,19 @@
   <section class="section">
     <div class="container">
       <div class="contact-grid">
-        <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks for reaching out! We\'ll be in touch within one business day. For urgent matters, call (228) 213-3019.'); this.reset();">
+        <!-- Replace REPLACE_ME in the form action with your Formspree form id from https://formspree.io. Submissions will not be delivered until this id is set. -->
+        <form class="contact-form" action="https://formspree.io/f/REPLACE_ME" method="POST">
           <div class="form-row">
-            <div class="form-group"><label>Name</label><input type="text" placeholder="Your name" required /></div>
-            <div class="form-group"><label>Email</label><input type="email" placeholder="you@business.com" required /></div>
+            <div class="form-group"><label for="name">Name</label><input id="name" name="name" type="text" placeholder="Your name" required /></div>
+            <div class="form-group"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@business.com" required /></div>
           </div>
           <div class="form-row">
-            <div class="form-group"><label>Phone</label><input type="tel" placeholder="(228) 555-0123" /></div>
-            <div class="form-group"><label>Business Name</label><input type="text" placeholder="Your business" /></div>
+            <div class="form-group"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="(228) 555-0123" /></div>
+            <div class="form-group"><label for="business">Business Name</label><input id="business" name="business" type="text" placeholder="Your business" /></div>
           </div>
           <div class="form-group">
-            <label>Service Interest</label>
-            <select>
+            <label for="service">Service Interest</label>
+            <select id="service" name="service">
               <option value="">Select a service</option>
               <option value="web-design">Web Design & Hosting</option>
               <option value="seo">SEO & Search Rankings</option>
@@ -114,9 +134,10 @@
               <option value="analytics">Data Analytics</option>
             </select>
           </div>
-          <div class="form-group"><label>Message</label><textarea placeholder="Tell us about your project..."></textarea></div>
+          <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell us about your project..."></textarea></div>
           <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Send Message</button>
         </form>
+        <p class="form-fallback">If the form doesn't work, call us at <a href="tel:+12282133019">(228) 213-3019</a> or email <a href="mailto:AllroundMS@Gmail.com">AllroundMS@Gmail.com</a>.</p>
         
         <div class="contact-info-card">
           <h3 style="margin-bottom: 24px;">Reach Us Directly</h3>
@@ -138,7 +159,7 @@
           </div>
           <div class="discovery-cta">
             <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:16px;">Prefer to talk live? Book a discovery call and let's map out your growth strategy.</p>
-            <a href="#" class="btn btn-secondary" style="width:100%;" onclick="alert('Discovery call booking coming soon! Please use the contact form for now.');">Book a Discovery Call</a>
+            <a href="tel:+12282133019" class="btn btn-secondary" style="width:100%;">Book a Discovery Call</a>
           </div>
         </div>
       </div>
@@ -148,16 +169,16 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
-        <div><a href="index.html" class="nav-logo"><img src="ams-logo.jpg" alt="AMS Logo" class="ams-logo-img" /><span>AMS</span></a><p style="color:var(--text-muted); margin-top:16px; font-size:0.88rem;">Accelerated Advancement for Your Business.</p></div>
+        <div><a href="index.html" class="nav-logo"><img src="ams-logo.svg" alt="AMS" class="ams-logo-img" /><span>AMS</span></a><p style="color:var(--text-muted); margin-top:16px; font-size:0.88rem;">Accelerated Advancement for Your Business.</p></div>
         <div class="footer-col"><h4>Quick Links</h4><a href="index.html">Home</a><a href="services.html">Services</a><a href="our-work.html">Our Work</a><a href="about.html">About</a><a href="pricing.html">Pricing</a></div>
         <div class="footer-col"><h4>Services</h4><a href="services.html">Web Design</a><a href="services.html">SEO</a><a href="services.html">Social Media</a><a href="services.html">Lead Generation</a></div>
-        <div class="footer-col"><h4>Contact</h4><a href="mailto:AllroundMS@Gmail.com">AllroundMS@Gmail.com</a><a href="tel:+12282133019">(228) 213-3019</a><a href="contact.html">Book a Discovery Call</a></div>
+        <div class="footer-col"><h4>Contact</h4><a href="mailto:AllroundMS@Gmail.com">AllroundMS@Gmail.com</a><a href="tel:+12282133019">(228) 213-3019</a><a href="tel:+12282133019">Book a Discovery Call</a></div>
       </div>
-      <div class="footer-bottom"><span>&copy; 2025 Allround Marketing Solutions (AMS).</span><span>All rights reserved.</span></div>
+      <div class="footer-bottom"><span>&copy; 2025–2026 Allround Marketing Solutions (AMS).</span><span>All rights reserved.</span></div>
     </div>
   </footer>
 
-  <button class="live-chat-btn" onclick="alert('Live chat is warming up! Email AllroundMS@Gmail.com for help.')">💬</button>
+  <a href="tel:+12282133019" class="live-chat-btn" aria-label="Call us">Call us</a>
 
   <script>
     document.getElementById('navToggle').addEventListener('click', () => { document.getElementById('navLinks').classList.toggle('open'); });
