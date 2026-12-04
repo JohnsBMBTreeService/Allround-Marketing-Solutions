@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing — Allround Marketing Solutions</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --bg: #0a0d14; --bg-elevated: #111624; --primary: #0a1aab; --accent: #e8640c; --text: #e8eaf2; --text-muted: #9aa3b5; --border: #1e2438; --radius: 16px; --font-display: 'Space Grotesk', sans-serif; --font-body: 'Inter', sans-serif; --nav-height: 72px; --transition: 0.3s ease; }
+    body { font-family: var(--font-body); background-color: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; } ul { list-style: none; }
+    .container { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; }
+    h1 { font-size: clamp(2.8rem, 7vw, 5.2rem); } h2 { font-size: clamp(2rem, 4.5vw, 3.4rem); }
+    .label { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.18em; color: var(--accent); display: block; margin-bottom: 14px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 28px; border-radius: 999px; font-weight: 600; font-size: 0.95rem; transition: transform var(--transition); }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 4px 20px rgba(232, 100, 12, 0.35); }
+    .btn-secondary { background: transparent; color: var(--text); border: 1.5px solid var(--border); }
+    .btn-sm { padding: 10px 22px; font-size: 0.88rem; }
+    .nav { position: fixed; top: 0; left: 0; right: 0; height: var(--nav-height); z-index: 1000; background: rgba(10, 13, 20, 0.85); backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); }
+    .nav .container { display: flex; align-items: center; justify-content: space-between; height: 100%; }
+    .nav-logo { display: flex; align-items: center; gap: 12px; }
+    .ams-logo-img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 15px rgba(232, 100, 12, 0.4); background-color: #000; }
+    .nav-logo span { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; }
+    .nav-links { display: flex; align-items: center; gap: 28px; }
+    .nav-links a { font-size: 0.88rem; font-weight: 500; color: var(--text-muted); transition: color var(--transition); }
+    .nav-links a:hover, .nav-links a.active { color: var(--accent); }
+    .nav-cta .btn { display: block; }
+    .nav-toggle { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 8px; }
+    .nav-toggle span { width: 24px; height: 2px; background: var(--text); border-radius: 2px; }
+    .page-header { padding: 140px 0 60px; text-align: center; background: radial-gradient(ellipse at top, rgba(10, 26, 171, 0.2), transparent 70%); border-bottom: 1px solid var(--border); }
+    .section { padding: 80px 0; }
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; align-items: stretch; }
+    .pricing-card { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: var(--radius); padding: 40px 32px; display: flex; flex-direction: column; position: relative; transition: transform var(--transition); }
+    .pricing-card:hover { transform: translateY(-4px); border-color: rgba(232, 100, 12, 0.3); }
+    .pricing-card.featured { border-color: var(--accent); background: linear-gradient(180deg, rgba(232,100,12,0.06) 0%, var(--bg-elevated) 100%); }
+    .pricing-card.featured::before { content: 'Most Popular'; position: absolute; top: -12px; left: 50%; transform: translateX(-50%); padding: 4px 18px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; }
+    .pricing-tier { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+    .pricing-price { font-family: var(--font-display); font-size: 1.1rem; color: var(--text); margin: 24px 0; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+    .pricing-features { list-style: none; margin-bottom: 32px; flex-grow: 1; }
+    .pricing-features li { display: flex; gap: 10px; font-size: 0.88rem; color: var(--text-muted); margin-bottom: 12px; }
+    .pricing-features li::before { content: '✓'; color: var(--accent); font-weight: 700; }
+    .footer { background: #070a10; padding: 64px 0 32px; }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 48px; }
+    .footer-col h4 { font-size: 0.78rem; text-transform: uppercase; color: var(--text-muted); margin-bottom: 20px; }
+    .footer-col a { display: block; font-size: 0.88rem; color: var(--text-muted); margin-bottom: 10px; transition: color var(--transition); }
+    .footer-col a:hover { color: var(--accent); }
+    .footer-bottom { border-top: 1px solid var(--border); padding-top: 24px; display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-muted); }
+    .live-chat-btn { position: fixed; bottom: 24px; right: 24px; width: 56px; height: 56px; border-radius: 50%; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 24px rgba(232, 100, 12, 0.5); z-index: 999; border: none; cursor: pointer; }
+    @media (max-width: 768px) {
+      .nav-links { display: none; position: fixed; top: var(--nav-height); left: 0; right: 0; background: var(--bg); flex-direction: column; padding: 24px; border-bottom: 1px solid var(--border); }
+      .nav-links.open { display: flex; } .nav-toggle { display: flex; } .nav-cta { display: none; }
+      .footer-grid { grid-template-columns: 1fr; } .pricing-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container">
+      <a href="index.html" class="nav-logo"><img src="ams-logo.jpg" alt="AMS Logo" class="ams-logo-img" /><span>AMS</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="our-work.html">Our Work</a>
+        <a href="about.html">About</a>
+        <a href="pricing.html" class="active">Pricing</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-cta"><a href="contact.html" class="btn btn-primary btn-sm">Get Started</a><button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button></div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="label">Pricing</span>
+      <h1>Simple, Transparent Tiers</h1>
+      <p style="color:var(--text-muted); max-width:600px; margin:20px auto 0;">Every project is unique. Contact us for a tailored quote that fits your exact needs and budget.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-tier">Basic</div>
+          <h3>Launch</h3>
+          <p style="color:var(--text-muted); font-size:0.88rem;">For new businesses ready to establish a professional presence.</p>
+          <div class="pricing-price">Starting from <strong style="color:var(--accent);">$X,XXX</strong></div>
+          <ul class="pricing-features">
+            <li>Custom 3–5 page website</li>
+            <li>Mobile-responsive design</li>
+            <li>Basic on-page SEO</li>
+            <li>Secure hosting setup</li>
+            <li>Contact form integration</li>
+            <li>30-day support</li>
+          </ul>
+          <a href="contact.html" class="btn btn-secondary" style="width:100%;">Request a Quote</a>
+        </div>
+        <div class="pricing-card featured">
+          <div class="pricing-tier">Standard</div>
+          <h3>Growth</h3>
+          <p style="color:var(--text-muted); font-size:0.88rem;">For businesses ready to compete and expand their reach.</p>
+          <div class="pricing-price">Starting from <strong style="color:var(--accent);">$X,XXX</strong></div>
+          <ul class="pricing-features">
+            <li>Everything in Basic</li>
+            <li>Up to 10-page website</li>
+            <li>Advanced SEO & keyword strategy</li>
+            <li>Social media setup & branding</li>
+            <li>Email marketing configuration</li>
+            <li>Analytics dashboard</li>
+            <li>90-day support</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary" style="width:100%;">Request a Quote</a>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-tier">Premium</div>
+          <h3>Dominate</h3>
+          <p style="color:var(--text-muted); font-size:0.88rem;">For serious operators who want a full digital growth engine.</p>
+          <div class="pricing-price">Pricing varies by scope</div>
+          <ul class="pricing-features">
+            <li>Everything in Standard</li>
+            <li>Unlimited-page custom website</li>
+            <li>Full SEO domination strategy</li>
+            <li>Lead generation funnels</li>
+            <li>Digital security hardening</li>
+            <li>IT & tech support retainer</li>
+            <li>Ongoing analytics & reporting</li>
+          </ul>
+          <a href="contact.html" class="btn btn-secondary" style="width:100%;">Request a Quote</a>
+        </div>
+      </div>
+      <p style="text-align:center; margin-top:40px; color:var(--text-muted); font-size:0.9rem;">Every project is unique. Contact us for a tailored quote.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><a href="index.html" class="nav-logo"><img src="ams-logo.jpg" alt="AMS Logo" class="ams-logo-img" /><span>AMS</span></a><p style="color:var(--text-muted); margin-top:16px; font-size:0.88rem;">Accelerated Advancement for Your Business.</p></div>
+        <div class="footer-col"><h4>Quick Links</h4><a href="index.html">Home</a><a href="services.html">Services</a><a href="our-work.html">Our Work</a><a href="about.html">About</a><a href="pricing.html">Pricing</a></div>
+        <div class="footer-col"><h4>Services</h4><a href="services.html">Web Design</a><a href="services.html">SEO</a><a href="services.html">Social Media</a><a href="services.html">Lead Generation</a></div>
+        <div class="footer-col"><h4>Contact</h4><a href="mailto:AllroundMS@Gmail.com">AllroundMS@Gmail.com</a><a href="tel:+12282133019">(228) 213-3019</a><a href="contact.html">Book a Discovery Call</a></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2025 Allround Marketing Solutions (AMS).</span><span>All rights reserved.</span></div>
+    </div>
+  </footer>
+
+  <button class="live-chat-btn" onclick="alert('Live chat is warming up! Email AllroundMS@Gmail.com for help.')">💬</button>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', () => { document.getElementById('navLinks').classList.toggle('open'); });
+  </script>
+</body>
+</html>
