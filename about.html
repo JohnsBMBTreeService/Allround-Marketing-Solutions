@@ -34,7 +34,7 @@
     .label { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.18em; color: var(--accent); display: block; margin-bottom: 14px; }
     .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 28px; border-radius: 999px; font-weight: 600; font-size: 0.95rem; transition: transform var(--transition); }
     .btn:hover { transform: translateY(-2px); }
-    .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 4px 20px rgba(232, 100, 12, 0.35); }
+    .btn-primary { background: #c3540a; color: #fff; box-shadow: 0 4px 20px rgba(232, 100, 12, 0.35); }
     .btn-secondary { background: transparent; color: var(--text); border: 1.5px solid var(--border); }
     .btn-sm { padding: 10px 22px; font-size: 0.88rem; }
     .nav { position: fixed; top: 0; left: 0; right: 0; height: var(--nav-height); z-index: 1000; background: rgba(10, 13, 20, 0.85); backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); }
@@ -70,7 +70,7 @@
     .footer-col a { display: block; font-size: 0.88rem; color: var(--text-muted); margin-bottom: 10px; transition: color var(--transition); }
     .footer-col a:hover { color: var(--accent); }
     .footer-bottom { border-top: 1px solid var(--border); padding-top: 24px; display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-muted); }
-    .live-chat-btn { position: fixed; bottom: 24px; right: 24px; min-width: 56px; height: 56px; padding: 0 16px; border-radius: 999px; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 24px rgba(232, 100, 12, 0.5); z-index: 999; border: none; cursor: pointer; font-size: 0.85rem; font-weight: 600; text-decoration: none; }
+    .live-chat-btn { position: fixed; bottom: 24px; right: 24px; min-width: 56px; height: 56px; padding: 0 16px; border-radius: 999px; background: #c3540a; color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 24px rgba(232, 100, 12, 0.5); z-index: 999; border: none; cursor: pointer; font-size: 0.85rem; font-weight: 600; text-decoration: none; }
     @media (max-width: 1024px) { .about-grid { grid-template-columns: 1fr; } .about-photo { max-width: 400px; margin: 0 auto; } }
     @media (max-width: 768px) {
       .nav-links { display: none; position: fixed; top: var(--nav-height); left: 0; right: 0; background: var(--bg); flex-direction: column; padding: 24px; border-bottom: 1px solid var(--border); }
@@ -97,6 +97,7 @@
     </div>
   </nav>
 
+  <main>
   <header class="page-header">
     <div class="container">
       <span class="label">About</span>
@@ -138,6 +139,7 @@
     </div>
   </section>
 
+  </main>
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
