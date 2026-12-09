@@ -34,7 +34,7 @@
     .label { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.18em; color: var(--accent); display: block; margin-bottom: 14px; }
     .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 28px; border-radius: 999px; font-weight: 600; font-size: 0.95rem; transition: transform var(--transition); }
     .btn:hover { transform: translateY(-2px); }
-    .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 4px 20px rgba(232, 100, 12, 0.35); }
+    .btn-primary { background: #c3540a; color: #fff; box-shadow: 0 4px 20px rgba(232, 100, 12, 0.35); }
     .btn-secondary { background: transparent; color: var(--text); border: 1.5px solid var(--border); }
     .btn-sm { padding: 10px 22px; font-size: 0.88rem; }
     .nav { position: fixed; top: 0; left: 0; right: 0; height: var(--nav-height); z-index: 1000; background: rgba(10, 13, 20, 0.85); backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); }
@@ -61,16 +61,16 @@
     .contact-info-card { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: var(--radius); padding: 36px; }
     .contact-info-item { display: flex; gap: 14px; margin-bottom: 24px; }
     .contact-info-icon { width: 40px; height: 40px; border-radius: 10px; background: rgba(10, 26, 171, 0.3); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
-    .contact-info-item h4 { font-size: 0.85rem; margin-bottom: 2px; }
+    .contact-info-item h4, .contact-info-item h3 { font-size: 0.85rem; margin-bottom: 2px; }
     .contact-info-item p { font-size: 0.9rem; color: var(--text-muted); }
     .discovery-cta { margin-top: 28px; padding-top: 28px; border-top: 1px solid var(--border); }
     .footer { background: #070a10; padding: 64px 0 32px; }
     .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 48px; }
-    .footer-col h4 { font-size: 0.78rem; text-transform: uppercase; color: var(--text-muted); margin-bottom: 20px; }
+    .footer-col h4, .footer-col h3 { font-size: 0.78rem; text-transform: uppercase; color: var(--text-muted); margin-bottom: 20px; }
     .footer-col a { display: block; font-size: 0.88rem; color: var(--text-muted); margin-bottom: 10px; transition: color var(--transition); }
     .footer-col a:hover { color: var(--accent); }
     .footer-bottom { border-top: 1px solid var(--border); padding-top: 24px; display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-muted); }
-    .live-chat-btn { position: fixed; bottom: 24px; right: 24px; min-width: 56px; height: 56px; padding: 0 16px; border-radius: 999px; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 24px rgba(232, 100, 12, 0.5); z-index: 999; border: none; cursor: pointer; font-size: 0.85rem; font-weight: 600; text-decoration: none; }
+    .live-chat-btn { position: fixed; bottom: 24px; right: 24px; min-width: 56px; height: 56px; padding: 0 16px; border-radius: 999px; background: #c3540a; color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 24px rgba(232, 100, 12, 0.5); z-index: 999; border: none; cursor: pointer; font-size: 0.85rem; font-weight: 600; text-decoration: none; }
     @media (max-width: 1024px) { .contact-grid { grid-template-columns: 1fr; } }
     @media (max-width: 768px) {
       .nav-links { display: none; position: fixed; top: var(--nav-height); left: 0; right: 0; background: var(--bg); flex-direction: column; padding: 24px; border-bottom: 1px solid var(--border); }
@@ -99,6 +99,7 @@
     </div>
   </nav>
 
+  <main>
   <header class="page-header">
     <div class="container">
       <span class="label">Get in Touch</span>
@@ -141,22 +142,22 @@
         <p class="form-fallback">If the form doesn't work, call us at <a href="tel:+12282133019">(228) 213-3019</a> or email <a href="mailto:AllroundMS@Gmail.com">AllroundMS@Gmail.com</a>.</p>
         
         <div class="contact-info-card">
-          <h3 style="margin-bottom: 24px;">Reach Us Directly</h3>
+          <h2 style="font-size: 1.17em; margin-bottom: 24px;">Reach Us Directly</h2>
           <div class="contact-info-item">
             <div class="contact-info-icon">📍</div>
-            <div><h4>Location</h4><p>Mississippi Gulf Coast, USA<br>Serving Nationwide</p></div>
+            <div><h3>Location</h3><p>Mississippi Gulf Coast, USA<br>Serving Nationwide</p></div>
           </div>
           <div class="contact-info-item">
             <div class="contact-info-icon">✉️</div>
-            <div><h4>Email</h4><p><a href="mailto:AllroundMS@Gmail.com">AllroundMS@Gmail.com</a></p></div>
+            <div><h3>Email</h3><p><a href="mailto:AllroundMS@Gmail.com">AllroundMS@Gmail.com</a></p></div>
           </div>
           <div class="contact-info-item">
             <div class="contact-info-icon">📞</div>
-            <div><h4>Phone</h4><p><a href="tel:+12282133019">(228) 213-3019</a></p></div>
+            <div><h3>Phone</h3><p><a href="tel:+12282133019">(228) 213-3019</a></p></div>
           </div>
           <div class="contact-info-item">
             <div class="contact-info-icon">🕐</div>
-            <div><h4>Hours</h4><p>Mon–Fri: 9am–6pm CST<br>Weekend: By appointment</p></div>
+            <div><h3>Hours</h3><p>Mon–Fri: 9am–6pm CST<br>Weekend: By appointment</p></div>
           </div>
           <div class="discovery-cta">
             <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:16px;">Prefer to talk live? Book a discovery call and let's map out your growth strategy.</p>
@@ -167,13 +168,14 @@
     </div>
   </section>
 
+  </main>
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
         <div><a href="index.html" class="nav-logo"><img src="ams-logo.webp" alt="AMS" class="ams-logo-img" width="44" height="44" loading="lazy" /><span>AMS</span></a><p style="color:var(--text-muted); margin-top:16px; font-size:0.88rem;">Accelerated Advancement for Your Business.</p></div>
-        <div class="footer-col"><h4>Quick Links</h4><a href="index.html">Home</a><a href="services.html">Services</a><a href="our-work.html">Our Work</a><a href="about.html">About</a><a href="pricing.html">Pricing</a></div>
-        <div class="footer-col"><h4>Services</h4><a href="services.html">Web Design</a><a href="services.html">SEO</a><a href="services.html">Social Media</a><a href="services.html">Lead Generation</a></div>
-        <div class="footer-col"><h4>Contact</h4><a href="mailto:AllroundMS@Gmail.com">AllroundMS@Gmail.com</a><a href="tel:+12282133019">(228) 213-3019</a><a href="tel:+12282133019">Book a Discovery Call</a></div>
+        <div class="footer-col"><h3>Quick Links</h3><a href="index.html">Home</a><a href="services.html">Services</a><a href="our-work.html">Our Work</a><a href="about.html">About</a><a href="pricing.html">Pricing</a></div>
+        <div class="footer-col"><h3>Services</h3><a href="services.html">Web Design</a><a href="services.html">SEO</a><a href="services.html">Social Media</a><a href="services.html">Lead Generation</a></div>
+        <div class="footer-col"><h3>Contact</h3><a href="mailto:AllroundMS@Gmail.com">AllroundMS@Gmail.com</a><a href="tel:+12282133019">(228) 213-3019</a><a href="tel:+12282133019">Book a Discovery Call</a></div>
       </div>
       <div class="footer-bottom"><span>&copy; 2025–2026 Allround Marketing Solutions (AMS).</span><span>All rights reserved.</span></div>
     </div>
